@@ -14,3 +14,5 @@ Here "testfile.txt" which was initially stored in another directory will be move
 	**Ex-** `touch textfile.txt`
 - **nano -** This command is used to enter the data in the created file. (ctrl+O -> Enter -> Ctrl+X)
 - **man (Manuals) -** This command is used to get manuals/help for any particular cmd u want to know about.
+- **cat -** This command stands for concatenate and is used to read the contents of a file.
+    **Ex-** `cat file_name`
